@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Fade District — an editorial barbershop for precise cuts, clean shaves, and considered style." />
+    <title>Fade District — Modern Barbering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="wordmark" href="#top" aria-label="Fade District home">
+          <span class="wordmark-mark">FD</span>
+          <span>Fade District</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+          <a href="#top">Home</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+          <a class="button button-small" href="#contact">Book Now <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="top" class="hero section-rule">
+        <div class="hero-art" aria-hidden="true">
+          <!-- Replace this visual block with a real photo of the business. -->
+          <div class="hero-art-label">PLACEHOLDER / STUDIO PORTRAIT</div>
+          <div class="hero-art-line"></div>
+          <div class="hero-art-number">01</div>
+        </div>
+        <div class="container hero-content">
+          <p class="eyebrow reveal">EST. 2024 <span></span> YOUR CITY, USA</p>
+          <h1 class="hero-title reveal">Cut with<br /><em>intention.</em></h1>
+          <p class="hero-copy reveal">Modern barbering for people who notice the details. Sharp work, warm service, no rush.</p>
+          <a class="button reveal" href="#contact">Reserve a chair <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-scroll" aria-hidden="true"><span></span> Scroll to explore</div>
+      </section>
+
+      <section id="services" class="services section-rule section-padding">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">THE MENU</p>
+            <h2>Good style<br /><em>takes time.</em></h2>
+            <p class="section-intro">Every service is built around the same idea: a thoughtful consultation, a precise finish, and a look that lasts beyond the chair.</p>
+          </div>
+          <div class="service-list">
+            <article class="service-row reveal"><span class="service-number">01</span><div><h3>The Signature Cut</h3><p>Consultation, tailored cut, style finish.</p></div><span class="service-price">$55</span></article>
+            <article class="service-row reveal"><span class="service-number">02</span><div><h3>Classic Scissor Cut</h3><p>Scissor-led shaping for a softer silhouette.</p></div><span class="service-price">$65</span></article>
+            <article class="service-row reveal"><span class="service-number">03</span><div><h3>Hot Towel Shave</h3><p>Traditional straight-razor shave with warm towels.</p></div><span class="service-price">$48</span></article>
+            <article class="service-row reveal"><span class="service-number">04</span><div><h3>Beard Architecture</h3><p>Shape, line-up, conditioning, and a clean finish.</p></div><span class="service-price">$38</span></article>
+            <article class="service-row reveal"><span class="service-number">05</span><div><h3>The Full Ritual</h3><p>Signature cut, beard detail, and hot towel shave.</p></div><span class="service-price">$95</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="gallery section-rule section-padding">
+        <div class="container">
+          <div class="gallery-top reveal"><p class="eyebrow">INSIDE THE SHOP</p><h2>A room for<br /><em>good work.</em></h2><p class="gallery-note">Quiet confidence, considered materials, and the kind of atmosphere that lets you settle in.</p></div>
+          <div class="gallery-grid">
+            <!-- Replace each placeholder with a real photo of the business or barbering work. -->
+            <div class="gallery-card gallery-card-tall reveal"><span>01 / CHAIR</span><strong>THE<br />RITUAL</strong></div>
+            <div class="gallery-card gallery-card-wide reveal"><span>02 / DETAIL</span><strong>BUILT<br />BY HAND</strong></div>
+            <div class="gallery-card gallery-card-square reveal"><span>03 / TEXTURE</span><strong>QUIET<br />PRECISION</strong></div>
+            <div class="gallery-card gallery-card-square gallery-card-accent reveal"><span>04 / AFTER</span><strong>LEAVE<br />SHARP</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section-rule section-padding">
+        <div class="container contact-grid">
+          <div class="contact-heading reveal"><p class="eyebrow">COME THROUGH</p><h2>Find your<br /><em>new standard.</em></h2><a class="button" href="mailto:hello@fadedistrict.com">Book by email <span aria-hidden="true">↗</span></a></div>
+          <div class="contact-details reveal">
+            <div class="detail-block"><p class="detail-label">LOCATION</p><address>123 Main Street<br />Your City, NY 10001<br /><a href="#map">Get directions ↗</a></address></div>
+            <div class="detail-block"><p class="detail-label">HOURS</p><p>Tue — Fri <strong>9am — 7pm</strong><br />Saturday <strong>9am — 5pm</strong><br />Sun — Mon <strong>Closed</strong></p></div>
+            <div class="socials"><a href="#instagram">Instagram</a><a href="#tiktok">TikTok</a><a href="mailto:hello@fadedistrict.com">Email</a></div>
+          </div>
+          <div id="map" class="map-placeholder reveal" role="img" aria-label="Map placeholder showing the barbershop location"><span>MAP / YOUR CITY</span><strong>123 MAIN STREET</strong><small>Replace with an embedded map for the real location.</small></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner"><a class="wordmark" href="#top"><span class="wordmark-mark">FD</span><span>Fade District</span></a><p>© <span id="current-year"></span> Fade District. All rights reserved.</p><a href="#top">Back to top ↑</a></div>
+    </footer>
+  </body>
+</html>
